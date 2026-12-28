@@ -1,6 +1,6 @@
-from secp256k1 import *
-from point import point, INFINITY
-from ECoperations import addingPoint, scalarMultiply
+from ecdsa_scratch import curve, G, key_generation, hash_message, signature_generation, signature_verification
+from Crypto.point import point, INFINITY
+from Crypto.ECoperations import addingPoint, scalarMultiply
 
 def check(nom, obtenu, attendu):
     print(f"{'OK   ' if obtenu == attendu else 'ECHEC'} | {nom} | attendu={attendu} | obtenu={obtenu}")
